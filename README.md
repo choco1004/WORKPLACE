@@ -1,2 +1,4 @@
 # WORKPLACE
 WORKPLACE
+fastapi
+uvicorn
